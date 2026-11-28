@@ -584,10 +584,28 @@ header .saveSlot .saveCompact{width:58px;min-width:58px;max-width:58px;height:36
 .slotChoices button{display:grid;gap:2px;text-align:left;min-height:44px}.slotChoices small{font-size:10px}
 @media(max-height:450px) and (orientation:landscape){.profileContext{min-height:27px}}
 .profileContext small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Studio navigation review: retain original artwork and compact chrome. */
+header #settingsCog{display:grid;place-items:center;flex:0 0 32px;min-width:32px;min-height:36px;color:var(--text)}
+header #settingsCog svg{width:21px;height:21px}
+.homeScreen .homeTiles{grid-template-rows:repeat(2,minmax(0,1fr))}
+@media(orientation:landscape) and (max-height:450px){.homeScreen .homeTiles{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}}
+@media(max-width:400px){header{gap:2px;padding-inline:4px}header .brand strong{font-size:12px}header #settingsCog{flex-basis:30px;min-width:30px}}
+.settingsMain{flex:0 0 auto}.settingsMain .settingsLine{min-height:48px}
+.loreCard{border-color:#79353d}.loreCard small{line-height:1.4}
+.vaultTabs{display:flex;gap:5px;flex:none}.vaultTabs button{flex:1;min-height:36px;font-size:12px;padding:4px}.vaultTabs button[aria-pressed=true]{background:var(--burg);border-color:var(--accent)}
+.vaultFileList{display:flex;flex-direction:column;gap:4px;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}
+.vaultFileRow{display:flex;align-items:stretch;gap:4px;min-height:48px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:2px}
+.vaultFileRow.selectedFile{border-color:var(--success)}
+.vaultFile{display:flex;align-items:center;gap:8px;flex:1;min-width:0;text-align:left;background:transparent;border:0;padding:4px 6px}
+.vaultFile>span:last-child{min-width:0;display:grid;gap:2px}.vaultFile strong{font-size:13px;overflow-wrap:anywhere}.vaultFile small{font-size:10px}.fileGlyph{display:grid;place-items:center;flex:0 0 24px;color:var(--accent)}.fileGlyph svg{width:22px;height:22px}
+.fileMenu{font-size:20px;min-width:44px;padding:0;background:transparent;border:0}
+.emptyFile{display:flex;align-items:center;gap:10px;padding:8px;min-height:36px;border:1px dashed var(--line);border-radius:8px;flex:none;color:var(--muted)}.emptyFile small{font-size:10px}
+@media(min-width:850px),(orientation:landscape) and (max-height:450px){.vaultFileList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(48px,auto);align-content:start}}
 </style></head><body>
 <div class="desktop" aria-hidden="true"><div class="deskname">MEATOS PROFESSIONAL · WORKSTATION 04</div><div class="files">▧ MeatVault<br><br>▧ Hamuel_Records.locked<br><br>▤ S.H.R.E.K._layers.txt</div></div>
 <main class="window" aria-label="OGX Controller Studio">
-<header><button id="home" class="icon homeMark" aria-label="Home" title="Home"><svg class="ham" viewBox="0 0 110 92" aria-hidden="true"><g stroke="#f06470" stroke-width="3" stroke-linejoin="round"><path d="M16 31C29 11 50 17 67 26L78 18C77 5 90 1 96 11Q100 16 98 21C111 22 109 37 98 40Q93 42 88 38L76 49C73 71 49 91 25 87C3 85 1 62 16 31Z" fill="#4c0e12"/><path d="M67 26L78 18C77 5 90 1 96 11Q100 16 98 21C111 22 109 37 98 40Q93 42 88 38L76 49Z" fill="#e9e3da"/><path d="M17 33Q27 24 38 38Q52 58 43 77Q39 86 24 81Q5 78 10 58Z" fill="#6e1012"/><path d="M35 20Q61 32 62 68M50 22Q76 42 71 56M42 42Q55 33 69 34M48 58Q63 48 76 48M47 72Q61 65 70 58" fill="none" stroke="#b3000a" stroke-width="2.6"/><ellipse cx="26" cy="59" rx="6" ry="10" fill="none" stroke="#e9e3da" stroke-width="4" transform="rotate(-20 26 59)"/></g><text x="104" y="8" font-size="8" fill="#e9e3da" text-anchor="end">™</text></svg></button><div class="brand"><strong>OGX Controller Studio™</strong></div><button id="status" type="button" class="statusButton" aria-label="Standalone mode, no device connected" title="Standalone mode" data-link="unknown" disabled><svg class="signal" viewBox="0 0 26 22" aria-hidden="true"><g class="bars" fill="currentColor"><rect x="1" y="16" width="4" height="5" rx="1"/><rect x="7" y="11" width="4" height="10" rx="1"/><rect x="13" y="6" width="4" height="15" rx="1"/><rect x="19" y="1" width="4" height="20" rx="1"/></g><path class="linkSlash" d="M2 2L24 21 M24 2L2 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle class="linkDot" cx="24" cy="19" r="2.4" fill="currentColor"/></svg><span class="srOnly" id="linkText">Standalone · signal not measured</span></button><div class="saveSlot"><button id="primary" class="saveCompact" hidden>Save</button></div><span id="saveState" class="srOnly" aria-live="polite"></span><button id="menu" class="icon" aria-label="Workspace menu">⋯</button></header>
+<header><button id="home" class="icon homeMark" aria-label="Home" title="Home"><svg class="ham" viewBox="0 0 110 92" aria-hidden="true"><g stroke="#f06470" stroke-width="3" stroke-linejoin="round"><path d="M16 31C29 11 50 17 67 26L78 18C77 5 90 1 96 11Q100 16 98 21C111 22 109 37 98 40Q93 42 88 38L76 49C73 71 49 91 25 87C3 85 1 62 16 31Z" fill="#4c0e12"/><path d="M67 26L78 18C77 5 90 1 96 11Q100 16 98 21C111 22 109 37 98 40Q93 42 88 38L76 49Z" fill="#e9e3da"/><path d="M17 33Q27 24 38 38Q52 58 43 77Q39 86 24 81Q5 78 10 58Z" fill="#6e1012"/><path d="M35 20Q61 32 62 68M50 22Q76 42 71 56M42 42Q55 33 69 34M48 58Q63 48 76 48M47 72Q61 65 70 58" fill="none" stroke="#b3000a" stroke-width="2.6"/><ellipse cx="26" cy="59" rx="6" ry="10" fill="none" stroke="#e9e3da" stroke-width="4" transform="rotate(-20 26 59)"/></g><text x="104" y="8" font-size="8" fill="#e9e3da" text-anchor="end">™</text></svg></button><div class="brand"><strong>OGX Controller Studio™</strong></div><button id="status" type="button" class="statusButton" aria-label="Standalone mode, no device connected" title="Standalone mode" data-link="unknown" disabled><svg class="signal" viewBox="0 0 26 22" aria-hidden="true"><g class="bars" fill="currentColor"><rect x="1" y="16" width="4" height="5" rx="1"/><rect x="7" y="11" width="4" height="10" rx="1"/><rect x="13" y="6" width="4" height="15" rx="1"/><rect x="19" y="1" width="4" height="20" rx="1"/></g><path class="linkSlash" d="M2 2L24 21 M24 2L2 21" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle class="linkDot" cx="24" cy="19" r="2.4" fill="currentColor"/></svg><span class="srOnly" id="linkText">Standalone · signal not measured</span></button><div class="saveSlot"><button id="primary" class="saveCompact" hidden>Save</button></div><span id="saveState" class="srOnly" aria-live="polite"></span><button id="settingsCog" class="icon" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 2h4l.7 3 2 .9 2.8-1.5 2.1 3.6-2.2 2.2v2.5l2.2 2.2-2.1 3.6-2.8-1.5-2 .9-.7 3h-4l-.7-3-2-.9-2.8 1.5-2.1-3.6 2.2-2.2v-2.5L2.4 8l2.1-3.6 2.8 1.5 2-.9z"/><circle cx="12" cy="11.5" r="3.3"/></svg></button><button id="menu" class="icon" aria-label="Workspace menu">⋯</button></header>
 <section id="content" aria-label="Workspace content"></section>
 <nav class="pager" aria-label="Panel navigation"><button id="prev" aria-label="Previous pane">‹</button><button id="pick" aria-label="Select pane"></button><button id="next" aria-label="Next pane">›</button></nav>
 
@@ -716,7 +734,8 @@ function controllerSvg(s,p,source,operation){
  const disabled=changed&&p.map[i-1]===0;
  const cls=[source===i?'selected':'',changed&&!disabled?'modified':'',shared?'shared':'',disabled?'mapDisabled':''].join(' '),dark=s==='classic'&&i===9,fill=dark?'#e9e3da':type==='face'&&i>=5&&i<=8?faceColors[i]:'#23242d';
  const label=source!==null&&operation==='remap'?names[i]:physicalName(s,i);
- const ar=label+(reserved&&source===null?' (reserved for IGR)':source===null&&p.custom?' → '+names[p.map[i-1]]:'')+(missing?' · output unassigned':'')+(shared?' · shared output':'');
+ const quick=operation==='remap'&&!p.custom&&type==='dpad',slot=({1:1,4:2,2:3,3:4})[i];
+ const ar=quick?'Assign QuadSlot '+slot:label+(reserved&&source===null?' (reserved for IGR)':source===null&&p.custom?' → '+names[p.map[i-1]]:'')+(missing?' · output unassigned':'')+(shared?' · shared output':'');
  svg+='<g class="'+cls+'" data-key="'+i+'" tabindex="0" role="button" aria-label="'+ar+'"><title>'+ar+'</title>';
  if(type==='dpad'){
  const rot=({1:0,2:180,3:-90,4:90})[i];
@@ -735,8 +754,9 @@ function controllerSvg(s,p,source,operation){
  if(type==='dpad'){
   const rot=({1:0,2:180,3:-90,4:90})[i],destination=changed&&source===null;
   const short=({0:'×',1:'UP',2:'DN',3:'L',4:'R',9:'W',10:'Bk',11:'L3',12:'R3',13:'Back',14:'Start',15:'G',16:'C'})[p.map[i-1]]||names[p.map[i-1]];
-  const offset=destination?-5:0;
+  const offset=destination||quick?-5:0;
   svg+='<path class="directionGlyph" transform="translate('+x+' '+(y+offset)+') rotate('+rot+')" d="M0 7V-7M-6 -1L0 -7L6 -1" fill="none" stroke="#f4f1ed" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>';
+  if(quick)svg+='<text class="quickSlotNumber" x="'+x+'" y="'+(y+10)+'" text-anchor="middle" fill="#83c997" font-size="10" font-weight="750" pointer-events="none">'+slot+'</text>';
   if(destination)svg+='<text class="directionTarget" x="'+x+'" y="'+(y+10)+'" text-anchor="middle" fill="#e9e3da" font-size="'+(short.length>3?7:9)+'" font-weight="750" pointer-events="none">'+short+'</text>';
  }else{
   const destination=changed&&source===null&&p.map[i-1]!==0;
@@ -1225,10 +1245,28 @@ function profileContext(p){
  const state=p.id===saved.active?'Active':p.id===library.active?'Pending activation':'Inactive';
  return '<button class="profileContext" id="profileContext" title="Change editing profile · Active: '+esc(active?.name||'Unknown')+'"><span>Editing: '+esc(p.name)+'</span><small>'+esc(state+(p.id!==saved.active?' · Active: '+(active?.name||'Unknown'):''))+' ▾</small></button>';
 }
+const directionNames=['↑','→','↓','←'];
+function vaultTabs(online){
+ return '<div class="vaultTabs"><button id="vaultLocal" aria-pressed="'+!online+'">Local files</button><button id="onlineVault" aria-pressed="'+online+'">Online catalog</button></div>';
+}
+function localVaultView(){
+ const saved=JSON.parse(baseline),items=library.profiles.filter(p=>library.schema!==4||p.id!==0),cap=12;
+ const rows=items.map(p=>{const slot=library.slots.indexOf(p.id),changed=JSON.stringify(p)!==JSON.stringify(saved.profiles.find(x=>x.id===p.id));return '<div class="vaultFileRow '+(p.id===editing?'selectedFile':'')+'"><button class="vaultFile" data-file-profile="'+p.id+'"><span class="fileGlyph">'+icon('vault')+'</span><span><strong>'+esc(p.name)+'</strong><small>'+esc((p.id<2?'Protected preset':'Custom profile')+(slot>=0?' · '+directionNames[slot]+' Slot '+(slot+1):' · Not assigned')+(p.id===saved.active?' · Active':'')+(changed?' · Unsaved':''))+'</small></span></button><button class="fileMenu" data-file-menu="'+p.id+'" aria-label="Actions for '+esc(p.name)+'">⋯</button></div>';}).join('');
+ const empty=Array.from({length:Math.max(0,cap-items.length)},(_,i)=>'<div class="emptyFile"><span>＋</span><small>Available profile position '+(items.length+i+1)+'</small></div>').join('');
+ return '<div class="quadHeader"><h2>MeatVault™</h2><button id="vaultClose" title="Back to QuadSlot">‹ QuadSlot</button></div>'+vaultTabs(false)+'<div class="vaultLibraryStatus"><strong>'+items.length+' / '+cap+' positions</strong><small>Local library · '+(dirty()?'Unsaved changes':'Saved')+'</small></div><div class="vaultFileList">'+rows+empty+'</div><div class="vaultActionBar"><button id="newProfile">＋ New</button><button id="import">Import</button><button id="export">Export selected</button></div>';
+}
+function fileActions(id){
+ const p=library.profiles.find(x=>x.id===id);if(!p)return;
+ const run=fn=>()=>{editing=id;fn();};
+ modal(p.name,'<small>Profile file · '+(p.id<2?'Protected preset':'Editable')+'</small>',[{label:'Close'}]);
+ $('modalBody').insertAdjacentHTML('beforeend','<div class="list slotChoices">'+[['Edit profile','fileEdit'],['Assign QuadSlot','fileAssign'],['Make active','fileActivate'],['Duplicate','fileDuplicate'],['Rename','fileRename'],['Export','fileExport'],['Delete','fileDelete']].map(([n,k])=>'<button id="'+k+'" '+((p.id<2&&['fileRename','fileDelete'].includes(k)||p.id===0&&library.schema===4&&k==='fileAssign'||p.id===library.active&&k==='fileActivate')?'disabled':'')+'>'+n+'</button>').join('')+'</div>');
+ const bind=(k,fn)=>$(k).onclick=()=>{closeModal();run(fn)();};
+ bind('fileEdit',()=>go('profiles',1));bind('fileAssign',assignEditing);bind('fileActivate',()=>activateProfile(id));bind('fileDuplicate',()=>createProfile(true));bind('fileRename',()=>nameDialog('Rename profile',p.name,n=>{p.name=n;render();}));bind('fileExport',()=>{exportProfile();render();});bind('fileDelete',deleteProfile);
+}
 function chooseEditing(){
  const saved=JSON.parse(baseline),active=saved.profiles.find(x=>x.id===saved.active);
- const choices=library.profiles.filter(x=>library.schema!==4||x.id!==0||x.id===editing);
- modal('Editing profile','<small>Active on controller: '+esc(active?.name||'Unknown')+'. Selecting an editor does not activate a profile. Unsaved edits stay in the draft.</small><div class="list slotChoices">'+choices.map(x=>'<button data-edit-profile="'+x.id+'" '+(x.id===editing?'disabled':'')+'><strong>'+esc(x.name)+'</strong><small>'+(x.id===editing?'Editing · ':'')+(x.id===saved.active?'Active':x.id===library.active?'Pending activation':x.id<2?'Protected':'Inactive')+'</small></button>').join('')+'</div><div class="row"><button id="contextOther">'+(deck==='controller'?'Input tuning':'Controller mapping')+'</button><button id="contextDetails">Profile details</button></div>',[{label:'Cancel'}]);
+ const choices=library.profiles.filter(x=>library.schema!==4||x.id!==0||x.id===editing).sort((a,b)=>{const ai=library.slots.indexOf(a.id),bi=library.slots.indexOf(b.id);return (ai<0?99:ai)-(bi<0?99:bi)||a.id-b.id;});
+ modal('Editing profile','<small>Active on controller: '+esc(active?.name||'Unknown')+'. Selecting an editor does not activate a profile. Unsaved edits stay in the draft.</small><div class="list slotChoices">'+choices.map(x=>'<button data-edit-profile="'+x.id+'" '+(x.id===editing?'disabled':'')+'><strong>'+esc(x.name)+'</strong><small>'+(library.slots.includes(x.id)?directionNames[library.slots.indexOf(x.id)]+' Slot '+(library.slots.indexOf(x.id)+1)+' · ':'')+(x.id===editing?'Editing · ':'')+(x.id===saved.active?'Active':x.id===library.active?'Pending activation':x.id<2?'Protected':'Inactive')+'</small></button>').join('')+'</div><div class="row"><button id="contextOther">'+(deck==='controller'?'Input tuning':'Controller mapping')+'</button><button id="contextDetails">Profile details</button></div>',[{label:'Cancel'}]);
  dialog.querySelectorAll('[data-edit-profile]').forEach(b=>b.onclick=()=>{closeModal();editing=+b.dataset.editProfile;source=null;group=0;advancedFocus=null;render();});
  $('contextOther').onclick=()=>{closeModal();go(deck==='controller'?'tuning':'controller',0);};
  $('contextDetails').onclick=()=>{closeModal();go('profiles',1);};
@@ -1248,6 +1286,7 @@ function finishImport(){
 function bindProfiles(){
  const bind=(id,fn)=>{const el=$(id);if(el)el.onclick=fn;};
  content.querySelectorAll('[data-quad-action]').forEach(b=>b.onclick=()=>quadActions(+b.dataset.quadAction));
+ bind('vaultLocal',()=>go('profiles',8));content.querySelectorAll('[data-file-profile]').forEach(b=>b.onclick=()=>{editing=+b.dataset.fileProfile;go('profiles',1);});content.querySelectorAll('[data-file-menu]').forEach(b=>b.onclick=()=>fileActions(+b.dataset.fileMenu));
  bind('profileContext',chooseEditing);bind('assignEditing',assignEditing);
  bind('duplicate',()=>createProfile(true));bind('newProfile',()=>createProfile(false));
  bind('rename',()=>{if(editable())nameDialog('Rename profile',profile().name,name=>{profile().name=name;render();});});
@@ -1289,14 +1328,14 @@ function validateVault(bytes){
  });
 }
 async function browseVault(){
- if(locked()||vaultLoading)return;
- go('profiles',9);vaultLoading=true;vaultNotice='Checking MeatVault…';vaultEntries=[];render();
+ if(locked())return;
+ go('profiles',9);if(vaultLoading)return;vaultLoading=true;vaultNotice='Checking MeatVault…';vaultEntries=[];render();
  try{vaultEntries=validateVault(await vaultFetch('manifest.json',32768));vaultNotice=vaultEntries.length?'Choose a profile to review.':'No profiles available.';}
  catch(e){vaultNotice='Could not reach MeatVault: '+e.message+'. Use Home Wi-Fi with internet or import a downloaded file.';}
  finally{vaultLoading=false;if(deck==='profiles'&&pane===9)render();}
 }
 function onlineVaultView(){
- return vaultHeading('MeatVault Online','Curated profiles · MeatMan Mods')+'<div class="vaultLibraryStatus"><small>'+esc(vaultNotice)+'</small><button id="vaultRefresh" '+(vaultLoading?'disabled':'')+'>Refresh</button></div><div class="onlineVaultList">'+vaultEntries.map((r,i)=>'<button class="onlineVaultItem" data-online-profile="'+i+'" '+(vaultLoading?'disabled':'')+'><strong>'+esc(r.name)+'</strong><small>'+esc(r.game+' · '+r.author)+'</small><span>'+esc(r.description)+'</span><small>Review &amp; import ›</small></button>').join('')+'</div><small class="quadFoot">Downloads are drafts until Save. No profile is activated or assigned automatically.</small>';
+ return '<div class="quadHeader"><h2>MeatVault™</h2><button id="vaultClose">‹ QuadSlot</button></div>'+vaultTabs(true)+'<div class="vaultLibraryStatus"><small>'+esc(vaultNotice)+'</small><button id="vaultRefresh" '+(vaultLoading?'disabled':'')+'>Refresh</button></div><div class="onlineVaultList">'+vaultEntries.map((r,i)=>'<button class="onlineVaultItem" data-online-profile="'+i+'" '+(vaultLoading?'disabled':'')+'><strong>'+esc(r.name)+'</strong><small>'+esc(r.game+' · '+r.author)+'</small><span>'+esc(r.description)+'</span><small>Review &amp; import ›</small></button>').join('')+'</div><small class="quadFoot">Downloads are drafts until Save. No profile is activated or assigned automatically.</small>';
 }
 async function downloadVault(i){
  if(locked()||vaultLoading||!vaultEntries[i])return;
@@ -1315,14 +1354,20 @@ async function downloadVault(i){
 
 'use strict';
 const $=id=>document.getElementById(id),content=$('content'),dialog=$('modal');
-const key='ogx-studio-next-review-v1';
+const reviewBuild=true;
+const key=reviewBuild?'ogx-studio-nav-review-v2':'ogx-studio-next-review-v1';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const copy=o=>JSON.parse(JSON.stringify(o));
 const base=(id,name,custom,map)=>({id,name,custom,left:100,right:100,igr:true,map,layers:StudioV3.encode(StudioV3.defaults())});
 const initial=()=>({schema:2,revision:1,active:2,slots:[0,1,2,255],profiles:[base(0,'Default Xbox',false,identityMap()),base(1,'Rainbow Six 3',true,identityMap().map(i=>({3:9,9:3,4:10,10:4})[i]||i)),base(2,'My profile',false,identityMap())]});
-let library=initial(),loadError='';
-try{const raw=deviceMode?null:localStorage.getItem(key);if(raw){const d=JSON.parse(raw);if(d.schema!==2||!Array.isArray(d.profiles)||!d.profiles.every(StudioV3.validProfile)||!d.profiles.some(p=>p.id===d.active))throw Error('Invalid preview library');library=d;}}catch(e){loadError=e.message;}
-let baseline=JSON.stringify(library),editing=library.active,deck='home',pane=0,skin='modern',source=null,group=0,restoreFocus=null;
+function reviewLibrary(){
+ const d=initial();d.schema=4;d.active=0;d.slots=[1,3,2,4];
+ d.profiles.push(base(3,'Halo 2 - Bumper Jumper',true,[9,2,3,4,10,7,1,8,5,6,11,12,13,14,15,16,17,18]),base(4,'Stock layout copy',false,identityMap()));
+ return d;
+}
+let library=reviewBuild?reviewLibrary():initial(),loadError='';
+try{const raw=deviceMode?null:localStorage.getItem(key);if(raw){const d=JSON.parse(raw);if(d.schema!==(reviewBuild?4:2)||!Array.isArray(d.profiles)||!d.profiles.every(StudioV3.validProfile)||!d.profiles.some(p=>p.id===d.active))throw Error('Invalid preview library');library=d;}}catch(e){loadError=e.message;}
+let baseline=JSON.stringify(library),editing=reviewBuild&&library.active===0?(library.profiles.find(p=>p.id>=2)?.id||1):library.active,deck='home',pane=0,skin='modern',source=null,group=0,restoreFocus=null;
 const last={};
 let vaultReturn=null,inspectTab=0,slotTarget=null,advancedScroll=0,advancedFocus=null;
 const profile=()=>library.profiles.find(p=>p.id===editing),editable=()=>editing>=2&&!locked(),dirty=()=>JSON.stringify(library)!==baseline;
@@ -1331,6 +1376,7 @@ const icons={controller:'<path d="M7 7h10q3 0 4 4l1 5q0 4-3 3l-4-4H9l-4 4q-3 1-3
 panes.settings=['Device','About'];panes.diagnostics=diagPanes;panes.network=networkPanes;panes.firmware=firmwarePanes;icons.network='<path d="M2 8q10-9 20 0M6 12q6-5 12 0M10 16q2-2 4 0M12 20h.1"/>';icons.firmware='<path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/>';icons.diagnostics='<path d="M2 12h5l3-8 4 16 3-8h5"/>';
 icons.profiles='<path d="M8 2h8v6h6v8h-6v6H8v-6H2V8h6Z"/>'+[[12,6,1],[18,12,2],[12,18,3],[6,12,4]].map(([x,y,n])=>'<text x="'+x+'" y="'+(y+1.4)+'" fill="currentColor" stroke="none" font-size="4" text-anchor="middle" font-weight="bold">'+n+'</text>').join('');
 icons.settings='<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2.2 2.2m9.6 9.6L19 19M5 19l2.2-2.2m9.6-9.6L19 5"/><circle cx="12" cy="12" r="8"/>';
+icons.vault='<path d="M3 7h18v14H3zM2 3h20v4H2zM9 11h6"/>';
 const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[k]+'</svg>';
 function go(d,i){if(dialog.open||locked())return;if(d==='profiles'&&i===2)i=0;if(d!=='profiles'||i===0)slotTarget=null;if(d==='controller'&&i===2&&!(deck==='controller'&&pane===2)){advancedScroll=0;advancedFocus=null;}if(deck==='profiles'&&['controller','tuning'].includes(d))vaultReturn=pane;else if(!['controller','tuning'].includes(d))vaultReturn=null;source=null;group=0;deck=d;pane=i===undefined?(last[d]||0):i;last[d]=pane;render();}
 function step(n){if(['controller','tuning','profiles','diagnostics'].includes(deck)||isSettings(deck))return;if(pane+n>=0&&pane+n<panes[deck].length)go(deck,pane+n);}
@@ -1348,25 +1394,25 @@ function exportProfile(){const p=profile(),blob=new Blob([JSON.stringify(StudioV
 // existing internal route IDs so the tested device operations remain unchanged.
 const isSettings=d=>['settings','network','firmware','about'].includes(d);
 function settingsHeader(){
- return '<div class="settingsHead">'+(deck==='settings'?'':'<button class="settingsBack" data-go="settings">‹ Settings</button>')+'<h2>'+(deck==='network'?'Network':deck==='firmware'?'MeatLink™':deck==='about'?'About':'Settings')+'</h2></div>';
+ return '<div class="settingsHead">'+(deck==='settings'?'':'<button class="settingsBack" data-go="settings">‹ Settings</button>')+'<h2>'+(deck==='network'?'Network':deck==='firmware'?'MeatLink™':deck==='about'?'About Device':'Settings')+'</h2></div>';
 }
 function settingsView(){
  const d=deviceStatus||{},live=deviceMode&&!deviceError&&!!deviceStatus;
- const about='<div class="settingsBrand"><strong>HAMBONE INDUSTRIES™</strong><small>A Meat Inc. subsidiary · Powered by S.H.R.E.K.</small></div><details class="settingsCredits"><summary>About &amp; credits</summary><small>Synthetic Hierarchical Response Enablement Kernel. Based on OGX-Mini, Bluepad32, BTstack and Pico SDK. Fictional branding. Controllers have layers.</small></details>';
+ const about='<div class="settingsBrand"><strong>HAMBONE INDUSTRIES™</strong><small>A Meat Inc. subsidiary · Powered by S.H.R.E.K.</small></div><details class="settingsCredits" open><summary>About &amp; credits</summary><small>Synthetic Hierarchical Response Enablement Kernel. Based on OGX-Mini, Bluepad32, BTstack and Pico SDK. Fictional branding. Controllers have layers.</small></details>';
  if(deck==='network')return networkView();
  if(deck==='firmware')return deviceMode?firmwareView():'<div class="card"><strong>No device connected</strong><small>Open the dongle local page to check for signed updates.</small></div>';
- if(deck==='about')return about;
- return '<div class="settingsMain"><div class="settingsIdentity">'+icon('settings')+'<div><h3>OGX-Mini DVD</h3><small>ESP32 · RP2040 · Single controller</small></div></div><button class="settingsLine" data-go="network">'+icon('network')+'<span><small>Network</small><strong>'+esc(live?(d.ssid?'Connected to '+d.ssid:d.ap?'Direct Wi-Fi connected':'Home Wi-Fi connected'):deviceMode?'Connection unavailable':'No device connected')+'</strong><small>'+esc(live?d.ip||'':'Standalone preview')+'</small></span><b>›</b></button><div class="settingsLine firmwareLine">'+icon('firmware')+'<span><small>Firmware</small><strong>'+esc(live?d.version:'Unavailable')+'</strong></span><button id="checkUpdates" '+(!live?'disabled':'')+'>Update</button><button data-go="firmware" aria-label="Firmware recovery and details">›</button></div><div class="settingsLine"><span><small>Configuration timeout</small><strong>5 min · fixed</strong></span><button id="settingsGaming" '+(!live?'disabled':'')+'>Return to gaming</button></div>'+about+'</div>';
+ if(deck==='about')return '<div class="aboutMark">'+icon('settings')+'<strong>OGX-Mini DVD</strong><small>MeatMan Mods · Controller Studio™</small></div><div class="settingsFields"><div class="settingsField"><small>Wireless processor</small><strong>ESP32 · 4 MiB flash</strong></div><div class="settingsField"><small>Xbox interface</small><strong>RP2040</strong></div><div class="settingsField"><small>Controller support</small><strong>Bluetooth Classic / BLE</strong></div><div class="settingsField"><small>Firmware</small><strong>'+esc(live?d.version:'Offline preview')+'</strong></div><div class="settingsField"><small>Firmware storage</small><strong>Dual OTA · 1792 KiB each</strong></div><div class="settingsField"><small>Configuration</small><strong>Single controller · Wi-Fi</strong></div></div>'+about+'<div class="card loreCard"><strong>Department of Applied Meat Sciences</strong><small>Internal memo 04 · S.H.R.E.K. has determined that controllers, like onions, have layers. All performance claims made by Hambone Industries are subject to the availability of lunch.</small><small>Fictional lore, not hardware specifications.</small></div>';
+ return '<div class="settingsMain"><div class="settingsIdentity">'+icon('settings')+'<div><h3>OGX-Mini DVD</h3><small>ESP32 · RP2040 · Single controller</small></div></div><button class="settingsLine" data-go="network">'+icon('network')+'<span><small>Network</small><strong>'+esc(live?(d.ssid?'Connected to '+d.ssid:d.ap?'Direct Wi-Fi connected':'Home Wi-Fi connected'):deviceMode?'Connection unavailable':'No device connected')+'</strong><small>'+esc(live?d.ip||'':'Standalone preview')+'</small></span><b>›</b></button><div class="settingsLine firmwareLine">'+icon('firmware')+'<span><small>Firmware</small><strong>'+esc(live?d.version:'Unavailable')+'</strong></span><button id="checkUpdates" '+(!live?'disabled':'')+'>Update</button><button data-go="firmware" aria-label="Firmware recovery and details">›</button></div><div class="settingsLine"><span><small>Configuration timeout</small><strong>5 min · fixed</strong></span><button id="settingsGaming" '+(!live?'disabled':'')+'>Return to gaming</button></div><button class="settingsLine" data-go="profiles">'+icon('profiles')+'<span><small>Profiles</small><strong>QuadSlot assignments</strong><small>Active: '+esc(JSON.parse(baseline).profiles.find(p=>p.id===JSON.parse(baseline).active)?.name||'Unavailable')+'</small></span><b>›</b></button><button class="settingsLine" data-vault-pane="8">'+icon('vault')+'<span><small>MeatVault™</small><strong>Profile files</strong><small>Local storage · Online catalog</small></span><b>›</b></button><button class="settingsLine" data-go="about">'+icon('about')+'<span><small>About Device</small><strong>Hardware · Software · Credits</strong></span><b>›</b></button></div>';
 }
 function renderHome(){
- const cards=tile('controller','Controller','ReFlex Mapping™')+tile('tuning','Tuning','Precision Response Matrix™')+tile('profiles','QuadSlot™','Custom quick access profiles<br>MeatVault protection and backup')+tile('diagnostics','SignalScope','Device instruments')+'<button class="tile settingsTile" data-go="settings">'+icon('settings')+'<span><strong>Settings</strong><small>Device · Network · Firmware</small></span><span class="settingsChevron">›</span></button>';
+ const cards=tile('controller','Controller','ReFlex Mapping™')+tile('tuning','Tuning','Precision Response Matrix™')+tile('profiles','QuadSlot™','Custom quick access profiles<br>MeatVault protection and backup')+tile('diagnostics','SignalScope','Device instruments');
  return '<div class="tiles homeTiles">'+cards+'</div>';
 }
 const skinRow=()=>'<div class="skinPicker" aria-label="Controller appearance">'+Object.entries(skins).map(([k,v])=>'<button data-skin="'+k+'" aria-pressed="'+(skin===k)+'" title="'+v.label+' appearance only">'+({classic:'Xbox S',modern:'Series X/S',dual:'PS5'})[k]+'</button>').join('')+'</div>';
 const mapToggle=p=>'<button id="toggleMap" class="mapPill" '+(!editable()?'disabled':'')+' aria-pressed="'+p.custom+'">Remap '+(p.custom?'ON':'OFF')+'</button>';
 function mapper(){
  const p=profile(),a=analyzeMap(p.map,p.igr);
- if(pane===0)return '<div class="mapperCard"><div class="mapperHeading"><h2>Controller mapping</h2>'+profileContext(p)+'</div><div class="mapperIntro">Enable Remap, tap the input to change, then tap its new Xbox output. Confirm and Save.</div><div class="mapperTop">'+skinRow()+'</div><div class="canvas" id="canvas"><div class="controllerStage">'+controllerSvg(skin,p,source,'remap')+mapToggle(p)+'</div></div><div class="mapperHint"><span class="prompt" role="status">'+(!editable()?'Factory preset — duplicate to edit.':!p.custom?'Turn on Remap to customize buttons.':source===null?'Tap a button to change its output.':'<strong>'+esc(physicalName(skin,source))+'</strong> → choose Xbox output.')+'</span>'+'<button id="other" class="textAction" '+(!p.custom||!editable()?'disabled aria-hidden="true" tabindex="-1"':'')+'>'+ (source!==null?'Other / disable':'Choose input')+'</button></div><div class="mapLegend"><span '+(!p.custom?'aria-hidden="true"':'')+'>Green: remapped · blue: shared · gold: missing · × disabled · R: reset</span><div class="mapperTools"><button id="mappingSummary" title="View all assignments">Summary</button><button id="advancedMapping" title="All inputs and outputs">Advanced ›</button></div></div>'+'</div>';
+ if(pane===0)return '<div class="mapperCard"><div class="mapperHeading"><h2>Controller mapping</h2>'+profileContext(p)+'</div><div class="mapperIntro">'+(p.custom?'Enable Remap, tap the input to change, then tap its new Xbox output. Confirm and Save.':'Remap OFF · Tap a D-pad direction to assign a QuadSlot. Enable Remap to edit buttons.')+'</div><div class="mapperTop">'+skinRow()+'</div><div class="canvas" id="canvas"><div class="controllerStage">'+controllerSvg(skin,p,source,'remap')+mapToggle(p)+'</div></div><div class="mapperHint"><span class="prompt" role="status">'+(!p.custom?'D-pad: ↑ 1 · → 2 · ↓ 3 · ← 4':!editable()?'Factory preset — duplicate to edit.':source===null?'Tap a button to change its output.':'<strong>'+esc(physicalName(skin,source))+'</strong> → choose Xbox output.')+'</span>'+'<button id="other" class="textAction" '+(!p.custom||!editable()?'disabled aria-hidden="true" tabindex="-1"':'')+'>'+ (source!==null?'Other / disable':'Choose input')+'</button></div><div class="mapLegend"><span '+(!p.custom?'aria-hidden="true"':'')+'>Green: remapped · blue: shared · gold: missing · × disabled · R: reset</span><div class="mapperTools"><button id="mappingSummary" title="View all assignments">Summary</button><button id="advancedMapping" title="All inputs and outputs">Advanced ›</button></div></div>'+'</div>';
  if(pane===1){let rows=p.map.map((t,i)=>t!==i+1?'<div class="item">'+esc(physicalName(skin,i+1))+' → Xbox '+esc(names[t])+'</div>':'').filter(Boolean);rows.push(...a.missing.map(i=>'<div class="item warning">Xbox '+esc(names[i])+' has no assigned input.</div>'),...a.duplicates.map(i=>'<div class="item info">Xbox '+esc(names[i])+' shared by '+a.owners[i].length+' inputs.</div>'));return '<h2>Assignment summary</h2><div class="row"><div class="card"><small>Changed</small><span class="metric">'+p.map.filter((t,i)=>t!==i+1).length+'</span></div><div class="card"><small>Missing</small><span class="metric warning">'+a.missing.length+'</span></div><div class="card"><small>Shared</small><span class="metric info">'+a.duplicates.length+'</span></div></div><div class="card"><small>'+(p.custom?'Custom mapping':'Stored map; bypassed')+'</small><div class="list">'+(rows.length?rows.slice(group*4,group*4+4).join(''):'No modified assignments.')+'</div><div class="row"><button id="groupPrev" '+(!group?'disabled':'')+'>‹</button><small>'+Math.min(group+1,Math.max(1,Math.ceil(rows.length/4)))+' / '+Math.max(1,Math.ceil(rows.length/4))+'</small><button id="groupNext" '+((group+1)*4>=rows.length?'disabled':'')+'>›</button></div><button id="resetMap" '+(!editable()?'disabled':'')+'>Restore stock map</button></div>';}
  if(pane===2){
   const groups=[['Face buttons',[5,6,7,8]],['Directional pad',[1,4,2,3]],['Shoulders and triggers',[9,10,17,18]],['Sticks and system',[11,12,13,14,15,16]]];
@@ -1393,7 +1439,9 @@ function proposal(target){
  modal(label,'<div class="bigArrow">'+esc(summary)+'</div><p>'+esc(description)+'</p>'+warnings.map(w=>'<p class="warning">'+esc(w)+'</p>').join('')+'<small>Changes apply to this draft until saved.</small>',[{label:'Cancel',run:()=>{source=null;render();content.querySelector('[data-key="'+s+'"]')?.focus({preventScroll:true});}},{label:'Confirm',primary:true,run:()=>{p.map=next;source=null;render();content.querySelector('[data-key="'+s+'"]')?.focus({preventScroll:true});}}],()=>{source=null;render();content.querySelector('[data-key="'+s+'"]')?.focus({preventScroll:true});});
 }
 function tap(i){
- if(deck!=='controller'||pane!==0||dialog.open||!editable())return;
+ if(deck!=='controller'||pane!==0||dialog.open||locked())return;
+ if(!profile().custom&&i>=1&&i<=4){slotDialog(({1:0,4:1,2:2,3:3})[i]);return;}
+ if(!editable())return;
  if(source===null&&isReserved(i,profile().igr)){go('controller',3);return;}
  if(!profile().custom)return;
  if(source===null){source=i;render();}
@@ -1412,14 +1460,10 @@ function renderProfiles(){
  const p=profile(),saved=JSON.parse(baseline),active=saved.profiles.find(x=>x.id===saved.active);
  if(pane===0){
   const slotNames=['↑','→','↓','←'],pending=library.active!==saved.active||JSON.stringify(library.slots)!==JSON.stringify(saved.slots);
-  return '<section class="quadDashboard"><div class="quadHeader"><h2>QuadSlot™</h2><button id="vaultLock" class="vaultLock" aria-pressed="false" title="Open local and online profile library">'+vaultLockIcon(false)+'<span>Locked</span></button></div><div class="quadGrid">'+library.slots.map((id,j)=>{const x=library.profiles.find(v=>v.id===id);return '<section class="quadCard quadDir'+j+' '+(id===saved.active?'activeQuad':'')+(id!==saved.active&&id===library.active?' pendingQuad':'')+'"><div class="quadCardTop"><strong>'+slotNames[j]+' '+(j+1)+'</strong><span class="quadStatus '+(id===saved.active?'isActive':id===library.active?'isPending':'')+'">'+(id===saved.active?'Active':id===library.active?'Pending':x?'Inactive':'Empty')+'</span><button data-slot="'+j+'" title="Assign or swap slot '+(j+1)+'" aria-label="Assign slot '+(j+1)+'">↔</button></div><button class="quadBody" data-quad-action="'+j+'" '+(x?'data-profile="'+x.id+'"':'')+'><strong class="quadName">'+esc(x?.name||'Unassigned')+'</strong>'+vaultMini(x)+'</button></section>';}).join('')+ '</div><div class="quadFooter"><button id="stockProfile" '+(library.active===0?'disabled':'')+'>Use stock</button><small class="quadFoot">'+(pending?'Pending selection / slots · Save to apply.':saved.active===0&&library.schema===4?'Stock mode · Hold LB + RB 0.6s, then D-pad.':!library.slots.includes(saved.active)?'Active outside slots: '+esc(active.name):(library.schema===4?'Hold LB + RB for 0.6s, then D-pad. Repeat to return to stock.':'Hold White + Black, then D-pad (firmware support pending).'))+'</small></div></section>';
+  return '<section class="quadDashboard"><div class="quadHeader"><h2>QuadSlot™</h2><button id="vaultLock" class="vaultLock" aria-pressed="false" title="Open MeatVault file browser">'+vaultLockIcon(false)+'<span>MeatVault</span></button></div><div class="quadGrid">'+library.slots.map((id,j)=>{const x=library.profiles.find(v=>v.id===id);return '<section class="quadCard quadDir'+j+' '+(id===saved.active?'activeQuad':'')+(id!==saved.active&&id===library.active?' pendingQuad':'')+'"><div class="quadCardTop"><strong>'+slotNames[j]+' '+(j+1)+'</strong><span class="quadStatus '+(id===saved.active?'isActive':id===library.active?'isPending':'')+'">'+(id===saved.active?'Active':id===library.active?'Pending':x?'Inactive':'Empty')+'</span><button data-slot="'+j+'" title="Assign or swap slot '+(j+1)+'" aria-label="Assign slot '+(j+1)+'">↔</button></div><button class="quadBody" data-quad-action="'+j+'" '+(x?'data-profile="'+x.id+'"':'')+'><strong class="quadName">'+esc(x?.name||'Unassigned')+'</strong>'+vaultMini(x)+'</button></section>';}).join('')+ '</div><div class="quadFooter"><button id="stockProfile" '+(library.active===0?'disabled':'')+'>Use stock</button><small class="quadFoot">'+(pending?'Pending selection / slots · Save to apply.':saved.active===0&&library.schema===4?'Stock mode · Hold LB + RB 0.6s, then D-pad.':!library.slots.includes(saved.active)?'Active outside slots: '+esc(active.name):(library.schema===4?'Hold LB + RB for 0.6s, then D-pad. Repeat to return to stock.':'Hold White + Black, then D-pad (firmware support pending).'))+'</small></div></section>';
  }
  if(pane===9)return onlineVaultView();
- if(pane===7||pane===8){
-  const assigning=slotTarget!==null;
-  const rows=library.profiles.filter(x=>library.schema!==4||x.id!==0).map(x=>'<button class="vaultProfile" '+(assigning?'data-assign-profile':'data-profile')+'="'+x.id+'" aria-label="'+(assigning?'Assign ':'Open ')+esc(x.name)+'" aria-current="'+(x.id===editing?'true':'false')+'"><span class="vaultProfileName">'+esc(x.name)+'</span><small>'+(x.id===saved.active?'● Active':x.id===library.active?'Pending active':x.id<2?'Protected':'Custom')+'</small></button>').join('');
-  return '<div class="quadHeader"><h2>MeatVault™</h2><button id="vaultClose" class="vaultLock localOpen" aria-pressed="true" title="Lock local library">'+vaultLockIcon(true)+'<span>Unlocked</span></button></div><div class="vaultLibraryStatus"><strong>'+(assigning?'Assign '+['↑','→','↓','←'][slotTarget]+' slot':'Local profile library')+'</strong><small>Local storage</small></div><div class="vaultLibrary">'+rows+'</div><div class="vaultActionBar"><button id="newProfile" '+(assigning?'disabled':'')+'>+ New</button><button id="import" '+(assigning?'disabled':'')+'>Import</button><button id="export" '+(assigning?'disabled':'')+'>Export selected</button><button id="onlineVault" '+(assigning?'disabled':'')+' title="Browse online MeatVault">Online vault ›</button></div>';
- }
+ if(pane===7||pane===8)return localVaultView();
  if(pane===1||pane===3){
   const t=StudioV3.decode(p.layers),count=[0,6,12,17].filter(i=>StudioV3.mask(t[i])).length;
   const status=p.id===saved.active?'Saved active':p.id===library.active?'Pending activation':'Not active';
@@ -1481,7 +1525,7 @@ function render(){
  const monitor=content.querySelector('.widgetDeck');if(monitor){monitor.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&!e.ctrlKey){e.preventDefault();monitor.scrollLeft+=e.deltaY;}},{passive:false});monitor.addEventListener('keydown',e=>{if(e.target===monitor&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();monitor.scrollBy({left:(e.key==='ArrowRight'?1:-1)*monitor.clientWidth,behavior:'smooth'});}});}
  $('pick').textContent=(deck==='home'?'Home':panes[deck][pane])+' · '+(pane+1)+' / '+panes[deck].length;$('prev').disabled=pane===0;$('next').disabled=pane===panes[deck].length-1;
  updateSaveBar();fitController();bindTuning();
- content.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{group=0;go(b.dataset.go,['controller','tuning','profiles','diagnostics','settings','network','firmware'].includes(b.dataset.go)?0:undefined);});
+ content.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{group=0;go(b.dataset.go,0);});
  content.querySelectorAll('[data-skin]').forEach(b=>b.onclick=()=>{skin=b.dataset.skin;source=null;render();});
 
  content.querySelectorAll('[data-key]').forEach(b=>{b.onclick=()=>tap(+b.dataset.key);b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tap(+b.dataset.key);}};});
@@ -1495,7 +1539,7 @@ function render(){
  bind('useProfile',()=>activateProfile(editing));bind('export',exportProfile);
  bind('groupPrev',()=>{group=pane===2&&deck==='controller'?(group+4)%5:Math.max(0,group-1);render();});bind('groupNext',()=>{group=pane===2&&deck==='controller'?(group+1)%5:group+1;render();});
  bindProfiles();bindDevice();syncDeviceChrome();
- if(deviceMode){if(locked()){for(const b of document.querySelectorAll('.window button,.window input,.window select'))b.disabled=true;}else{$('home').disabled=$('menu').disabled=$('pick').disabled=false;}
+ if(deviceMode){if(locked()){for(const b of document.querySelectorAll('.window button,.window input,.window select'))b.disabled=true;}else{$('home').disabled=$('menu').disabled=$('settingsCog').disabled=$('pick').disabled=false;}
  const retry=$('retryDevice');if(retry){retry.disabled=false;retry.onclick=()=>refreshDevice({initial:true});}
  }
  if(focused)content.querySelector('[data-key="'+focused+'"]')?.focus({preventScroll:true});
@@ -1515,7 +1559,7 @@ function picker(workspaces){
  if($('menuStatus'))$('menuStatus').onclick=()=>{closeModal();connectionDetails();};
  if($('menuGaming'))$('menuGaming').onclick=()=>{closeModal();leaveGaming();};
 }
-$('menu').onclick=()=>picker(true);$('pick').onclick=()=>picker(false);
+$('settingsCog').onclick=()=>go('settings',0);$('menu').onclick=()=>picker(true);$('pick').onclick=()=>picker(false);
 let gesture=null;
 content.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'||e.target.closest('button,input,select,textarea,svg,[data-key]')||dialog.open)return;gesture={x:e.clientX,y:e.clientY,id:e.pointerId};});
 content.addEventListener('pointerup',e=>{if(!gesture||e.pointerId!==gesture.id)return;const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;gesture=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){group=0;step(dx<0?1:-1);}});
