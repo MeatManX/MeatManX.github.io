@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.21",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "5bff8e704db0a3213a8462f3facc19c76bcc5bc0375cce17a05abbab959010ce",
+      "notes": "Approved crimson Home icons and navigation review: Settings cog, Profiles/MeatVault/About shortcuts, contextual file browser, D-pad quick assignments when Remap OFF, prioritized QuadSlot editing selector and single live report activity gauge. Full diagnostics retained. Same signed image size as dev20, 25% OTA free. No radio, gameplay, storage format, partition or RP2040 changes. Signature and five browser/mock/offline suites passed; physical testing pending. Dev20 retained."
+    },
+    {
       "version": "v1.0.0-dev.20",
       "channel": "experimental",
       "size": 1376244,
