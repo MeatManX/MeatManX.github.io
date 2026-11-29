@@ -3,11 +3,18 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.28",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "1247cff4b81b0c11c395e9b91cfc9536de9959cb1541ba85106ee253f5e1f73c",
+      "notes": "Approved unified SignalScope DualCore and independent RP2040 firmware catalog. Experimental Lab5 fixed-window flash staging and readback, no activation. Preserves ESP32 rollback checks and RAM-only test. Signed build and host/browser tests passed; physical staging test pending."
+    },
+    {
       "version": "v1.0.0-dev.27",
       "channel": "experimental",
       "size": 1376244,
       "sha256": "2671e497164e8f43c6e56e67216e689c096412124b623a76d2056a02addfbef2",
-      "notes": "Fresh candidate after reported Dev26 rollback. Keeps signature/rollback checks, minimum 15s validation, adds up to 15s startup grace, boot diagnostics and 45s power retention warning. Lab4 RAM-only transfer retained; no RP flash writes. Build and browser tests passed; physical validation pending."
+      "notes": "Fresh candidate after reported Dev26 rollback. Keeps signature/rollback checks, minimum 15s validation, adds up to 15s startup grace, boot diagnostics and 45s power retention warning. Lab4 RAM-only transfer retained; no RP flash writes. Build and browser tests passed; physical validation pending. Owner confirmed validated boot and 84604-byte RAM-only transfer PASS with zero retries."
     },
     {
       "version": "v1.0.0-dev.26",

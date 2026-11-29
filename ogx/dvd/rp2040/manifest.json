@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "product": "ogx-dvd-rp2040",
+  "releases": [
+    {
+      "version": "v0.1.0-lab.5",
+      "channel": "experimental",
+      "stage_only": true,
+      "min_lab": 5,
+      "size": 96944,
+      "sha256": "dd9d571cd504fdeb5a80fab0a728bbe900347b6619c8e7f9b7404aa3dba1e511",
+      "uf2_sha256": "b1d983d6d13f8c8afeedab786ea2b97baf155aaff9ed936918e753f8078b0f24",
+      "notes": "Experimental Lab.5 flash staging receiver. Manual BOOTSEL install required initially. Stage copy into unused 128 KiB window and verify readback; never activates staged firmware."
+    },
+    {
+      "version": "v0.1.0-lab.4",
+      "channel": "experimental",
+      "stage_only": true,
+      "min_lab": 5,
+      "size": 93252,
+      "sha256": "00642d87debc3f307c037808ef0a59d4ef83e14eaa8d7ff05e943437cdaf3dff",
+      "uf2_sha256": "487ec8d1776890838077f019e2c8c21b49a07d0763af5b371988a70b23c00eb1",
+      "notes": "Known working Lab.4 RAM-only transfer receiver. Manual BOOTSEL recovery. Can be used as staging payload when Lab.5 is running."
+    }
+  ]
+}
