@@ -3,11 +3,18 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.27",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "2671e497164e8f43c6e56e67216e689c096412124b623a76d2056a02addfbef2",
+      "notes": "Fresh candidate after reported Dev26 rollback. Keeps signature/rollback checks, minimum 15s validation, adds up to 15s startup grace, boot diagnostics and 45s power retention warning. Lab4 RAM-only transfer retained; no RP flash writes. Build and browser tests passed; physical validation pending."
+    },
+    {
       "version": "v1.0.0-dev.26",
       "channel": "experimental",
       "size": 1376244,
       "sha256": "60804ba4df2955ec2e5d7a3dc21aae2092b0da68af8d4d57d51ee1d19b4e2b60",
-      "notes": "MeatLink RAM-only RP2040 transfer test for Lab.4. Local raw .bin sample, acknowledged UART chunks, final SHA-256 comparison. No RP2040 flash write or activation. Existing diagnostics and gameplay settings retained. Host and browser tests passed; physical transfer pending. Dev25 retained."
+      "notes": "MeatLink RAM-only RP2040 transfer test for Lab.4. Local raw .bin sample, acknowledged UART chunks, final SHA-256 comparison. No RP2040 flash write or activation. Existing diagnostics and gameplay settings retained. Host and browser tests passed; physical transfer pending. Dev25 retained. Owner reported rollback on initial hardware trial; use Dev27 for further testing. Cause not confirmed."
     },
     {
       "version": "v1.0.0-dev.25",
