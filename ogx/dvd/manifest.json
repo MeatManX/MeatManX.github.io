@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.24",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "bae7aff7f4b33a0c67cffed2c3b921fa0aa9ebfe99672b960ebdd27de779a6dc",
+      "notes": "Automatic read-only RP2040 sampling while SignalScope is visible, bounded retries and UART RX-byte diagnostics. Shows firmware identity, uptime, USB state and USB completion/I2C write rates when lab.2 replies. No RP2040 reflash, radio change, gameplay transport change or flash-writing support. Signed build and host/browser tests passed; hardware test pending. Dev23 retained."
+    },
+    {
       "version": "v1.0.0-dev.23",
       "channel": "experimental",
       "size": 1376244,
