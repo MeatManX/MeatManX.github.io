@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.25",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "2553dea4936e8a8f24688c77bab484466685f991f5439bf87a629cbd854768db",
+      "notes": "SignalScope ESP32/RP2040 instrument views. Lab.3 read-only flash JEDEC identity, advertised capacity, uncalibrated temperature, timing, USB skips and UART error flags. Lab.2 compatible. No gameplay scheduling, radio, baud rate or flash layout changes. Signed build and browser tests passed, physical testing pending. Dev24 retained."
+    },
+    {
       "version": "v1.0.0-dev.24",
       "channel": "experimental",
       "size": 1376244,
