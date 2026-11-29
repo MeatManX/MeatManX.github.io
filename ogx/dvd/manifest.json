@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.23",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "63fc3422418355079f0e902335e94acc89d672dea211913e18c927ff6858d523",
+      "notes": "Experimental dual-processor rumble diagnostics. SignalScope manual RP2040 probe includes ESP32 cumulative I2C motor feedback and Bluetooth dispatch peaks; lab.2 RP2040 adds USB and I2C counters. No gameplay timing, radio, transport or RP flash updates. Lab.2 is separate manual UF2 with corrected Xbox gamepad output capability response. Host tests and signed build passed; physical verification pending. Dev22 retained."
+    },
+    {
       "version": "v1.0.0-dev.22",
       "channel": "experimental",
       "size": 1376244,
