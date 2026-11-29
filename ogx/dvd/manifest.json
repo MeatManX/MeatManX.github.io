@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.26",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "60804ba4df2955ec2e5d7a3dc21aae2092b0da68af8d4d57d51ee1d19b4e2b60",
+      "notes": "MeatLink RAM-only RP2040 transfer test for Lab.4. Local raw .bin sample, acknowledged UART chunks, final SHA-256 comparison. No RP2040 flash write or activation. Existing diagnostics and gameplay settings retained. Host and browser tests passed; physical transfer pending. Dev25 retained."
+    },
+    {
       "version": "v1.0.0-dev.25",
       "channel": "experimental",
       "size": 1376244,
