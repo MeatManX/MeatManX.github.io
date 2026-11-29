@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.22",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "aec80d379e5629950c508c430fcc02330d7be52cc04872d389e1c8ffdccee557",
+      "notes": "Experimental read-only RP2040 UART probe in SignalScope. Stock RP2040 expected to return no compatible reply; lab.1 can report version, uptime, USB state and UART exchange time. Manual only, bounded timeout, no RP2040 flash/reset or background polling. Signature and parser/browser tests passed; physical testing pending. Dev21 retained."
+    },
+    {
       "version": "v1.0.0-dev.21",
       "channel": "experimental",
       "size": 1376244,
