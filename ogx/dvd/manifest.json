@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.30",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "5430a9c577e8d558d7ca10f52e084db929567592074c3a2d91a5d753cab366e0",
+      "notes": "ESP32-only game rumble diagnostic candidate. Dedicated prioritized I2C feedback slot, 10ms read timeout, detailed read/write failure counters and uptime. Lab6 FlashGuard retained. Signed build and host/browser tests passed; physical rumble fix pending."
+    },
+    {
       "version": "v1.0.0-dev.29",
       "channel": "experimental",
       "size": 1376244,
