@@ -3,11 +3,18 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.29",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "efb28d9a031f7e4ea40c695561a92efc727ef09bd94d634f702746f84c73382b",
+      "notes": "FlashGuard recovery, bounded HTTP block replay and read-only staged flash verification for Lab6. Last terminal transfer report in RAM, explicit recovery for soft faults; hard release faults remain blocked. No RP activation. Signed build and host/browser tests passed; physical recovery test pending."
+    },
+    {
       "version": "v1.0.0-dev.28",
       "channel": "experimental",
       "size": 1376244,
       "sha256": "1247cff4b81b0c11c395e9b91cfc9536de9959cb1541ba85106ee253f5e1f73c",
-      "notes": "Approved unified SignalScope DualCore and independent RP2040 firmware catalog. Experimental Lab5 fixed-window flash staging and readback, no activation. Preserves ESP32 rollback checks and RAM-only test. Signed build and host/browser tests passed; physical staging test pending."
+      "notes": "Approved unified SignalScope DualCore and independent RP2040 firmware catalog. Experimental Lab5 fixed-window flash staging and readback, no activation. Preserves ESP32 rollback checks and RAM-only test. Signed build and host/browser tests passed; physical staging test pending. Owner reported successful Lab5 physical flash staging after reboot retries."
     },
     {
       "version": "v1.0.0-dev.27",

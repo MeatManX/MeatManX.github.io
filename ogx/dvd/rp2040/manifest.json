@@ -3,6 +3,16 @@
   "product": "ogx-dvd-rp2040",
   "releases": [
     {
+      "version": "v0.1.0-lab.6",
+      "channel": "experimental",
+      "stage_only": true,
+      "min_lab": 5,
+      "size": 100416,
+      "sha256": "8b4a1ebd18535d7a1a0a443ec67a61951a7924e9432794e67f23024fb768ef3d",
+      "uf2_sha256": "331635c692f6f5c3153c11db9435176d70a0e9faad78c93cc5d7a3c3c717d3e9",
+      "notes": "FlashGuard with separated lockout/readback/release failures, no-write recovery handshake and post-reboot read-only verification. Requires manual BOOTSEL install to enable new recovery commands. Staging never activates firmware."
+    },
+    {
       "version": "v0.1.0-lab.5",
       "channel": "experimental",
       "stage_only": true,
