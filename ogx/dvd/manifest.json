@@ -3,6 +3,13 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.32",
+      "channel": "experimental",
+      "size": 1376244,
+      "sha256": "119a2011ad080dcd9dc6dba71b23ce5b03e0ec3ad526ae33394377337a8271c1",
+      "notes": "Targeted I2C hardware clock-stretch timeout candidate: 80000 APB cycles (1ms), register readback diagnostics. Dev31 confirmed all 143 rumble feedback reads timed out before the software deadline. RP2040 Lab6 unchanged. Signed and browser-tested; hardware validation pending."
+    },
+    {
       "version": "v1.0.0-dev.30",
       "channel": "experimental",
       "size": 1376244,
