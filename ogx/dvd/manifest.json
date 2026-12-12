@@ -3,6 +3,20 @@
   "product": "ogx-dvd-wireless",
   "releases": [
     {
+      "version": "v1.0.0-dev.56",
+      "channel": "experimental",
+      "size": 1441780,
+      "sha256": "2ed60221b9f7523d4d1eea5815482346713cefb18129e6de16faa51dd6a7a93b",
+      "notes": "ReduX Foundation Alpha 1 wireless baseline \u2014 Input Fidelity R2. Owner-tested Xbox digital inputs without skipped or stuck buttons, Switch Pro improvement, PS4 unchanged, OCS sync and Mario Kart gameplay. Gameplay-only state comparison, periodic refresh and bounded I2C delivery. Signed ESP32 update for compatible Foundation DVD dongles only; RP2040 unchanged. Wider hardware/rumble/reconnect regression pending. Export profiles and keep power connected through validation."
+    },
+    {
+      "version": "v1.0.0-dev.55",
+      "channel": "experimental",
+      "size": 1441780,
+      "sha256": "a466f3c2d3d25c806bae13dab5661d55a8d2ef423fbef3a915e10f9ee4da4491",
+      "notes": "Previous Foundation Alpha 1 signed ESP32 baseline; retained for recovery/downgrade. Dev56 recommended for wireless input fidelity. Compatible Foundation DVD hardware only; export profiles and keep power connected through validation."
+    },
+    {
       "version": "v1.0.0-dev.32",
       "channel": "experimental",
       "size": 1376244,
