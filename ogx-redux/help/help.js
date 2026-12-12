@@ -19,6 +19,7 @@ function render(focus=false){
  $('choose').hidden=active;
  $('controls').hidden=!active;$('pager').hidden=!active;
  document.querySelectorAll('[data-wireless-only]').forEach(el=>el.hidden=active&&m!=='wireless');
+ document.querySelectorAll('[data-guide-modes]').forEach(el=>el.hidden=active&&!el.dataset.guideModes.split(' ').includes(m));
  lessons.forEach(el=>{el.hidden=!active||el.id!==id;el.classList.remove('enter')});
  if(!active){if(focus)$('choose').scrollIntoView({block:'start'});return}
  const count=route.steps.length;
@@ -31,6 +32,7 @@ function render(focus=false){
  $('prev').disabled=i===0;
  $('next').textContent=i===count-1?'Finish ✓':'Next →';
  const el=$(id);el.classList.add('enter');
+ el.querySelectorAll('img').forEach(img=>{if(!img.closest('[hidden],details:not([open])'))img.loading='eager'});
  if(focus){el.querySelector('h2').focus({preventScroll:true});$('controls').scrollIntoView({block:'start',behavior:'instant'})}
 }
 $('jump').addEventListener('change',()=>{if(mode)go(mode,$('jump').value)});
