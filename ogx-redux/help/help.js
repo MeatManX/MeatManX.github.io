@@ -1,8 +1,8 @@
 'use strict';
 const routes={
- wireless:{label:'Wireless ReduX',steps:['connect','network','library','reflex','tuning','precision','quadslot','gaming','ocs-install','ocs-import','ocs-edit','ocs-save','help','updates']},
- wired:{label:'Wired ReduX',steps:['wired-connect','ocs-install','ocs-import','ocs-edit','ocs-save','help']},
- ocs:{label:'Controller Studio',steps:['ocs-install','ocs-import','ocs-edit','ocs-save','help']}
+ wireless:{label:'Wireless ReduX',steps:['connect','network','library','reflex','tuning','precision','quadslot','gaming','ocs-install','ocs-import','ocs-edit','ocs-reflex','ocs-precision','ocs-stick-response','ocs-stick-deadzones','ocs-stick-limits','ocs-triggers','ocs-save','ocs-sync','ocs-test','ocs-settings','ocs-update','ocs-exit','help','updates']},
+ wired:{label:'Wired ReduX',steps:['wired-connect','ocs-install','ocs-import','ocs-edit','ocs-reflex','ocs-precision','ocs-stick-response','ocs-stick-deadzones','ocs-stick-limits','ocs-triggers','ocs-save','ocs-sync','ocs-test','ocs-settings','ocs-update','ocs-exit','help']},
+ ocs:{label:'Controller Studio',steps:['ocs-install','ocs-import','ocs-edit','ocs-reflex','ocs-precision','ocs-stick-response','ocs-stick-deadzones','ocs-stick-limits','ocs-triggers','ocs-save','ocs-sync','ocs-test','ocs-settings','ocs-update','ocs-exit','help']}
 };
 const $=id=>document.getElementById(id);
 const lessons=Array.from(document.querySelectorAll('.lesson'));
